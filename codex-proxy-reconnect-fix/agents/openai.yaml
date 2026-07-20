@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Proxy Reconnect Fix"
+  short_description: "Fix Codex reconnecting through a local proxy"
+  default_prompt: "Use $codex-proxy-reconnect-fix to diagnose and repair Codex Desktop Reconnecting issues with a local proxy."
